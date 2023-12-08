@@ -2,6 +2,7 @@ Welcome to the B0-Field-Mapping-for-Siemens-3T-Prisma-scanner wiki!
 
 
 # B0-Field-Mapping
+# **Introduction:**
 
 B0 field mapping for Siemens 3T Prisma scanner using Siemens predefined gre_field_map pulse sequence and available FSL tools is outlined.
 
