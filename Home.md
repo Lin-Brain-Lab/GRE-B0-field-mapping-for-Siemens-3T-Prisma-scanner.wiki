@@ -18,8 +18,12 @@ The magnitude images are also used for brain extraction (i.e. filtering the back
 The simple schematic of the gre_field_map pulse sequence's timing diagram:
 <img width="739" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/f219c997-5966-466c-bbe7-9d73703e10a0">
 
+**Suggested protocol:**
+
 <img width="600" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/57535f8d-eaea-46b5-a9cc-e4f2a02077b7">
 <img width="609" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/393e01b3-5cf6-46a8-91d9-78378680a315">
+
+**Scaled B0 map reconstruction using FSL tools:**
 
 <img width="543" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/df27b7cc-f3e8-4b60-869c-6c61f9d0ab6b">
 
