@@ -36,3 +36,5 @@ Below, the simple schematic of the gre_field_map pulse sequence's timing diagram
 (1) https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 
 (2) https://ece-classes.usc.edu/ee591/library/Pauly-FieldMaps.pdf
+
+(3) https://mriquestions.com/how-to-map-bo.html
