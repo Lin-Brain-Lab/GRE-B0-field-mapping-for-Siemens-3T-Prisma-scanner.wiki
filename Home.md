@@ -1,7 +1,7 @@
 Welcome to the B0-Field-Mapping-for-Siemens-3T-Prisma-scanner wiki!
 
 
-# B0-Field-Mapping
+# B0 field mapping
 ## **1. Introduction:**
 
 
