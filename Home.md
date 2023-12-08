@@ -7,8 +7,6 @@ B0 field mapping for Siemens 3T Prisma scanner using Siemens predefined gre_fiel
 
 The Siemens predefined field mapping pulse seuqnece, required protocol, and necessary FSL tools for the field map reconstruction are described. 
 
-The simple schematic of the gre_field_map pulse sequence's timing diagram:
-
 Any multi-echo gradient echo pulse sequence can be used for B0 field mapping. However, Siemens predefined pulse sequence (i.e. gre_field_map) can be easily employed for this purpose.
 Siemens pulse sequence, collects two sets of images at two different echo times (i.e. by default with a 2.46ms echo time difference) per scan. Field map data from the Siemens pulse sequence takes the form of one phase difference map, and two magnitude images, one for each echo time.
 
@@ -17,4 +15,7 @@ to extract the correctly calibrated fieldmap in units of rad/s.
 
 The magnitude images are also used for brain extraction (i.e. filtering the background noise), as a part of the field map reconstruction process.
 
+The simple schematic of the gre_field_map pulse sequence's timing diagram:
 <img width="739" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/f219c997-5966-466c-bbe7-9d73703e10a0">
+
+[2_Protocol.pdf](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13619183/2_Protocol.pdf)
