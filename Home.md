@@ -12,7 +12,7 @@ The Siemens predefined field mapping pulse seuqnece, required protocol, and nece
 ## **2. Field map data acquisition:**
 
 Any multi-echo gradient echo pulse sequence can be used for the B0 field mapping. However, Siemens predefined pulse sequence (i.e. gre_field_map) can be easily employed for this purpose.
-Siemens pulse sequence, collects two sets of images at two different echo times (i.e. by default with a 2.46ms echo time difference) per scan. Field map data from the Siemens pulse sequence takes the form of one phase difference map, and two magnitude images, one for each echo time.
+Siemens pulse sequence, collects two sets of images at two different echo times TE1 and TE2 (i.e. by default with a 2.46ms echo time difference) per scan. Field map data from the Siemens pulse sequence takes the form of one phase difference map, and two magnitude images, one for each echo time.
 
 The generated phase difference map can be directly used on the console for qualitative analysis. For quantitative analyses, such as EPI image un-distortion, the generated phase difference map needs to be post-processed (e.g. through the available FSL tools) to extract the correctly calibrated field map in units of rad/s.
 
