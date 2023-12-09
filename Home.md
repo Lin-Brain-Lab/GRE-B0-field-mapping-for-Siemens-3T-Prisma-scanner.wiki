@@ -21,7 +21,7 @@ Below, the simple schematic of the gre_field_map pulse sequence's timing diagram
 <img width="739" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/f219c997-5966-466c-bbe7-9d73703e10a0">
 
 ## **3. Example protocol:**
-An example protocol is provided, however, it can be modified to meet the spatial resolution or slice position/orientation needs.
+An example protocol is provided, however, it can be modified to meet the required spatial resolution or slice position/orientation.
 <img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
 
