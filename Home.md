@@ -83,3 +83,13 @@ The sample in vivo data presented on this page were acquired using the following
 
 (3) https://mriquestions.com/how-to-map-bo.html
 
+***
+
+## **7. The sample data:**
+[Mag_e1.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625604/Mag_e1.nii.gz)
+[Mag_e2.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625605/Mag_e2.nii.gz)
+[ph.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625606/ph.nii.gz)
+[Mag_e1_brain.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625607/Mag_e1_brain.nii.gz)
+[FieldMap.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625608/FieldMap.nii.gz)
+
+
