@@ -86,10 +86,16 @@ The sample in vivo data presented on this page were acquired using the following
 ***
 
 ## **7. The sample data:**
-[Mag_e1.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625604/Mag_e1.nii.gz)
-[Mag_e2.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625605/Mag_e2.nii.gz)
-[ph.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625606/ph.nii.gz)
-[Mag_e1_brain.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625607/Mag_e1_brain.nii.gz)
-[FieldMap.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625608/FieldMap.nii.gz)
+[Mag_TE1.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625613/Mag_TE1.nii.gz)
+
+[Mag_TE2.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625614/Mag_TE2.nii.gz)
+
+[PH.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625615/PH.nii.gz)
+
+[Mag_TE1_brain.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625617/Mag_TE1_brain.nii.gz)
+
+[FieldMap.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625618/FieldMap.nii.gz)
+
+
 
 
