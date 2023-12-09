@@ -8,6 +8,8 @@ Welcome to the B<sub>0</sub> field mapping for Siemens 3T Prisma scanner wiki!
 B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens predefined gre_field_map pulse sequence and available FSL tools is outlined.
 The Siemens predefined field mapping pulse sequence, required protocol, and necessary FSL tools for the field map reconstruction are described. 
 
+***
+
 ## **2. B<sub>0</sub> field map data acquisition:**
 
 Any multi-echo gradient echo pulse sequence can be used for the B<sub>0</sub> field mapping. However, Siemens predefined pulse sequence (i.e. gre_field_map) can be easily employed for this purpose.
@@ -20,18 +22,44 @@ The magnitude images are also used for brain extraction (i.e. filtering the back
 Below, the simple schematic of the gre_field_map pulse sequence's timing diagram is shown:
 <img width="739" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/f219c997-5966-466c-bbe7-9d73703e10a0">
 
+***
+
 ## **3. Example protocol:**
 An example protocol is provided:
 
 <img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
+***
 
 ## **4. Scaled B<sub>0</sub> field map reconstruction using FSL tools:**
-The B<sub>0</sub> field map reconstruction process is explained step-by-step:
+To reconstruct the B<sub>0</sub> field map through the fsl_prepare_fieldmap GUI, following inputs are required:
 
-<img width="543" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/df27b7cc-f3e8-4b60-869c-6c61f9d0ab6b">
+1. Phase difference map
+1. Brain extracted magnitude image
+1. Difference of Echo Times in ms (i.e. default is usually 2.46ms on Siemens)
 
-<img width="547" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/d77e26b7-30a1-43d0-b2d8-2cac8e3dbc94">
+
+The reconstruction process is described step-by-step:
+
+**Step 1:**
+Get the magnitude and phase difference Dicom images off the scanner, and convert them to Nifti files (i.e. *.nii.gz).
+
+**Step 2:**
+Note the difference of echo times from the console in ms.
+
+**Step 3:**
+Use the best looking magnitude image, and brain extract it (i.e. mask the background noise) through FSL Bet by typing _bet_gui_ in the command line:
+
+<img width="602" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/d6330e9d-9f75-4cee-ad4a-fcba78be7607">
+
+Brain extraction of the magnitude image is very important and must be tight - that is, it must exclude all non-brain voxels and any voxels with only a small partial volume contribution. The reason for this is that these areas are normally very noisy in the phase image.
+
+**Step 4:**
+Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase difference map, brain extracted magnitude data, and the difference of the echo times in ms, and set the name and location of the output file, as desired:
+
+<img width="478" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/67361410-6f29-4605-aadf-4197aae0ef2d">
+
+***
 
 ## **5. In vivo example:**
 Example in vivo images/maps are presented from the suggested protocol above:
@@ -47,6 +75,8 @@ Example in vivo images/maps are presented from the suggested protocol above:
 ### 5.5. B<sub>0</sub> field map in rad/s:
 ![Field map (rad:sec)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/20a7df68-79d9-4803-86c0-6060dab21ac0)
 
+***
+
 ## **6. References:**
 
 (1) https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
@@ -54,3 +84,4 @@ Example in vivo images/maps are presented from the suggested protocol above:
 (2) https://ece-classes.usc.edu/ee591/library/Pauly-FieldMaps.pdf
 
 (3) https://mriquestions.com/how-to-map-bo.html
+
