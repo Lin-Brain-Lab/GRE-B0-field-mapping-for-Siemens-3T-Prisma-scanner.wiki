@@ -23,14 +23,7 @@ Below, the timing diagram of the _gre_field_map_ pulse sequence is depicted:
 
 ***
 
-## **3. Example protocol:**
-The sample in vivo data presented on this page were acquired using the following protocol:
-
-<img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
-
-***
-
-## **4. Scaled B<sub>0</sub> field map reconstruction using FSL:**
+## **3. Scaled B<sub>0</sub> field map reconstruction using FSL:**
 To reconstruct the B<sub>0</sub> field map through the _fsl_prepare_fieldmap_ GUI, following inputs are required:
 
 1. Phase difference map
@@ -57,6 +50,13 @@ Brain extraction of the magnitude image is very important and must be tight - th
 Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase difference map, brain extracted magnitude data, and the difference of the echo times in ms, and set the name and location of the output file, as desired:
 
 <img width="478" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/67361410-6f29-4605-aadf-4197aae0ef2d">
+
+***
+
+## **4. Example protocol:**
+The sample in vivo data presented on this page were acquired using the following protocol:
+
+<img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
 ***
 
