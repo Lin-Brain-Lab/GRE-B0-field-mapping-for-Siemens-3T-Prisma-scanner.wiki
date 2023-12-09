@@ -22,9 +22,8 @@ Below, the simple schematic of the gre_field_map pulse sequence's timing diagram
 
 ## **3. Example protocol:**
 A protocol as an example is provided, however, it can be modified to meet the spatial resolution or slice position/orientation needs.
-<img width="600" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/57535f8d-eaea-46b5-a9cc-e4f2a02077b7">
+<img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
-<img width="609" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/393e01b3-5cf6-46a8-91d9-78378680a315">
 
 ## **4. Scaled B<sub>0</sub> map reconstruction using FSL tools:**
 <img width="543" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/df27b7cc-f3e8-4b60-869c-6c61f9d0ab6b">
@@ -32,6 +31,7 @@ A protocol as an example is provided, however, it can be modified to meet the sp
 <img width="547" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/d77e26b7-30a1-43d0-b2d8-2cac8e3dbc94">
 
 ## **5. In vivo example:**
+Example in vivo images/maps are presented from the suggested protocol above:
 
 ### 5.1. Magnitude image from TE1:
 ![Mag_TE1](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/9b5b6a10-5ef5-4f84-b075-6c1293a4d91a)
@@ -39,7 +39,7 @@ A protocol as an example is provided, however, it can be modified to meet the sp
 ![Phase difference](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/dccc24a8-41d2-425e-ac69-f32e2dcb4330)
 ### 5.3. Brain extracted magnitude image from TE1:
 ![Mag_TE1 (brain extracted)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/3ba41dfc-60ad-4d97-a2ed-4f1178fc5045)
-### 5.4. Field map in rad/se:
+### 5.4. Field map in rad/s:
 ![Field map (rad:sec)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/20a7df68-79d9-4803-86c0-6060dab21ac0)
 
 ## **6. References:**
