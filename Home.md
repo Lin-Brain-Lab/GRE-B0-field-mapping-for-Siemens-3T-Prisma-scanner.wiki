@@ -2,14 +2,14 @@ Welcome to the B<sub>0</sub> field mapping for Siemens 3T Prisma scanner wiki!
 
 
 # B<sub>0</sub> field mapping
-## **1. Introduction:**
+## **1. Introduction**
 
 
 B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens predefined _gre_field_map_ pulse sequence and available FSL tools is outlined. The Siemens _gre_field_map_ pulse sequence is introduced, and B<sub>0</sub> field map reconstruction procedure through _fsl_prepare_fieldmap_ GUI is described. For this purpose, an example protocol is provided, and an in vivo example is presented. All the data presented on this page can be found attached at the bottom of the page in the form of NIfTI files.
 
 ***
 
-## **2. B<sub>0</sub> field map data acquisition:**
+## **2. B<sub>0</sub> field map data acquisition**
 
 Any multi-echo gradient echo pulse sequence can be used for the B<sub>0</sub> field mapping. However, Siemens predefined pulse sequence (i.e. _gre_field_map_) can be easily employed for this purpose.
 Siemens pulse sequence, collects two sets of images at two different echo times TE1 and TE2 (i.e. by default with a 2.46ms echo time difference) per scan. Field map data from the Siemens pulse sequence takes the form of one phase difference map, and two magnitude images, one for each echo time.
@@ -23,7 +23,7 @@ Below, the timing diagram of the _gre_field_map_ pulse sequence is depicted:
 
 ***
 
-## **3. Scaled B<sub>0</sub> field map reconstruction using FSL:**
+## **3. Scaled B<sub>0</sub> field map reconstruction using FSL**
 To reconstruct the B<sub>0</sub> field map through the _fsl_prepare_fieldmap_ GUI, following inputs are required:
 
 1. Phase difference map
@@ -53,14 +53,14 @@ Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase 
 
 ***
 
-## **4. Protocol:**
+## **4. Protocol**
 The in vivo data presented on this page were acquired using the following protocol:
 
 <img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
 ***
 
-## **5. In vivo example:**
+## **5. In vivo example**
 
 ### 5.1. Magnitude images from TE1:
 ![Mag_TE1](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/9b5b6a10-5ef5-4f84-b075-6c1293a4d91a)
@@ -75,7 +75,7 @@ The in vivo data presented on this page were acquired using the following protoc
 
 ***
 
-## **6. References:**
+## **6. References**
 
 (1) https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 
@@ -85,7 +85,7 @@ The in vivo data presented on this page were acquired using the following protoc
 
 ***
 
-## **7. The presented data:**
+## **7. The presented data**
 [Mag_TE1.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625613/Mag_TE1.nii.gz)
 
 [Mag_TE2.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625614/Mag_TE2.nii.gz)
