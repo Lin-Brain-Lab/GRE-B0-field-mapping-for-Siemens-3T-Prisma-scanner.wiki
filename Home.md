@@ -24,7 +24,7 @@ Below, the timing diagram of the _gre_field_map_ pulse sequence is depicted:
 ***
 
 ## **3. Example protocol:**
-An example protocol is provided:
+The sample in vivo data presented on this pages acquired using the following protocol:
 
 <img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
