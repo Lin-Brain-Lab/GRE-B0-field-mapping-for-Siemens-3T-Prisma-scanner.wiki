@@ -31,7 +31,7 @@ An example protocol is provided:
 
 ***
 
-## **4. Scaled B<sub>0</sub> field map reconstruction using FSL tools:**
+## **4. Scaled B<sub>0</sub> field map reconstruction using FSL:**
 To reconstruct the B<sub>0</sub> field map through the fsl_prepare_fieldmap GUI, following inputs are required:
 
 1. Phase difference map
