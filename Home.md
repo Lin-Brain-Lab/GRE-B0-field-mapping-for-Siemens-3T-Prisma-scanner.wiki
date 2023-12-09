@@ -18,7 +18,7 @@ The generated phase difference map can be directly used on the console for quali
 
 The magnitude images are also used for brain extraction (i.e. filtering the background noise), as a part of the field map reconstruction process.
 
-Below, the timing diagram of the gre_field_map pulse sequence is depicted:
+Below, the timing diagram of the _gre_field_map_ pulse sequence is depicted:
 <img width="739" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/f219c997-5966-466c-bbe7-9d73703e10a0">
 
 ***
