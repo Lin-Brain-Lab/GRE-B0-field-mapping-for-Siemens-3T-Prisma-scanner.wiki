@@ -61,7 +61,6 @@ The sample in vivo data presented on this page were acquired using the following
 ***
 
 ## **5. In vivo example:**
-Example in vivo images/maps are presented from the suggested protocol in 4:
 
 ### 5.1. Magnitude images from TE1:
 ![Mag_TE1](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/9b5b6a10-5ef5-4f84-b075-6c1293a4d91a)
