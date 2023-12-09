@@ -5,7 +5,7 @@ Welcome to the B<sub>0</sub> field mapping for Siemens 3T Prisma scanner wiki!
 ## **1. Introduction:**
 
 
-B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens predefined gre_field_map pulse sequence and available FSL tools is outlined. The Siemens predefined field mapping pulse sequence is introduced, and B<sub>0</sub> field map reconstruction procedure through _fsl_prepare_fieldmap_ is described.
+B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens predefined _gre_field_map_ pulse sequence and available FSL tools is outlined. The Siemens predefined field mapping pulse sequence is introduced, and B<sub>0</sub> field map reconstruction procedure through _fsl_prepare_fieldmap_ is described.
 
 ***
 
