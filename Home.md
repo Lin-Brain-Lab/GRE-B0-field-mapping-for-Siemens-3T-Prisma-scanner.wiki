@@ -5,7 +5,7 @@ Welcome to the B<sub>0</sub> field mapping for Siemens 3T Prisma scanner wiki!
 ## **1. Introduction**
 
 
-B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens predefined _gre_field_map_ pulse sequence and available FSL tools is outlined. The Siemens _gre_field_map_ pulse sequence is introduced, and B<sub>0</sub> field map reconstruction procedure through _fsl_prepare_fieldmap_ GUI is described. For this purpose, an example protocol is provided, and an in vivo example is presented. All the data presented on this page can be found attached at the bottom of the page in the form of NIfTI files.
+B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens predefined _gre_field_map_ pulse sequence and available FSL tools is outlined. The Siemens _gre_field_map_ pulse sequence is introduced, and B<sub>0</sub> field map reconstruction procedure through _fsl_prepare_fieldmap_ GUI is described. For this purpose, an example protocol is provided, and an in vivo example is presented. 
 
 ***
 
@@ -84,18 +84,3 @@ The in vivo data presented on this page were acquired using the following protoc
 (3) https://mriquestions.com/how-to-map-bo.html
 
 ***
-
-## **7. The presented data**
-[Mag_TE1.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625613/Mag_TE1.nii.gz)
-
-[Mag_TE2.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625614/Mag_TE2.nii.gz)
-
-[PH.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625615/PH.nii.gz)
-
-[Mag_TE1_brain.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625617/Mag_TE1_brain.nii.gz)
-
-[FieldMap.nii.gz](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/files/13625618/FieldMap.nii.gz)
-
-
-
-
