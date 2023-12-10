@@ -54,7 +54,7 @@ Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase 
 ***
 
 ## **4. Protocol**
-The in vivo data presented on this page were acquired using the following protocol:
+The in vivo data presented on this page in 5 was acquired using the following protocol:
 
 <img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
