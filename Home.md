@@ -62,7 +62,7 @@ The in vivo data presented in 5 was acquired using the following protocol:
 ***
 
 ## **5. In vivo example**
-For demonstration, 20 sample in vivo axial slices are shown, which include:
+For demonstration, 20 sample in vivo axial slices from a healthy female volunteer are shown, which include:
  
 ### 5.1. Magnitude images from TE1:
 ![Mag_TE1](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/9b5b6a10-5ef5-4f84-b075-6c1293a4d91a)
