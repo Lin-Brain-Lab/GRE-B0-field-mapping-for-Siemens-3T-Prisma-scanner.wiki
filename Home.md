@@ -71,7 +71,7 @@ The in vivo data presented on this page in 5 was acquired using the following pr
 ![Phase difference](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/dccc24a8-41d2-425e-ac69-f32e2dcb4330)
 ### 5.4. Brain extracted magnitude images from TE1:
 ![Mag_TE1 (brain extracted)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/3ba41dfc-60ad-4d97-a2ed-4f1178fc5045)
-### 5.5. B<sub>0</sub> field maps in rad/s:
+### 5.5. Reconstructed B<sub>0</sub> field maps in rad/s:
 ![Field map (rad:sec)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/20a7df68-79d9-4803-86c0-6060dab21ac0)
 
 ***
