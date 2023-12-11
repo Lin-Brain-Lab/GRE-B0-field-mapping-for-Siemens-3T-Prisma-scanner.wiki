@@ -13,7 +13,7 @@ B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens _gre_fie
 
 Any multi-echo gradient echo pulse sequence can be used for the B<sub>0</sub> field mapping. However, Siemens predefined _gre_field_map_ pulse sequence can be easily employed for this purpose.
 
-Siemens pulse sequence, collects two sets of images at two different echo times TE1 and TE2 (i.e. by default with a 2.46ms echo time difference) per scan. Field map data from the Siemens pulse sequence takes the form of one phase difference map, and two magnitude images, one for each echo time.
+Siemens pulse sequence, collects two sets of images at two different echo times TE1 and TE2 (i.e. by default with a 2.46ms time difference) per scan. Field map data from the Siemens pulse sequence takes the form of one phase difference map, and two magnitude images, one for each echo time.
 
 The generated phase difference map can be directly used on the console for qualitative analysis. For quantitative analyses, such as EPI image un-distortion, the generated phase difference map needs to be post-processed (e.g. through the available FSL tools) to extract the correctly calibrated B<sub>0</sub> field map in units of rad/s.
 
