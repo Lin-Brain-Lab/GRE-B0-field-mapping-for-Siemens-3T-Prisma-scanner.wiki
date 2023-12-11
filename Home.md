@@ -41,7 +41,7 @@ Get the magnitude and phase difference Dicom images off the scanner, and convert
 Note the difference of echo times from the console in ms.
 
 **Step 3:**
-Use the best looking magnitude image, and brain extract it (i.e. to mask the background noise) through FSL Bet by typing _bet_gui_ in the command line:
+Use the best looking magnitude image, and brain extract it (i.e. to mask the background noise) through the FSL Bet by typing _bet_gui_ in the command line:
 
 <img width="602" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/d6330e9d-9f75-4cee-ad4a-fcba78be7607">
 
