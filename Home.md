@@ -29,7 +29,7 @@ To reconstruct the B<sub>0</sub> field map through the _fsl_prepare_fieldmap_ GU
 
 1. Phase difference map
 1. Brain extracted magnitude image
-1. Difference of Echo Times in ms (i.e. default is usually 2.46ms on Siemens)
+1. Difference of echo times in ms
 
 
 The reconstruction process is described step-by-step:
