@@ -9,7 +9,7 @@ B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens _gre_fie
 
 ***
 
-## **2. B<sub>0</sub> field map data acquisition**
+## **2. Data acquisition for B<sub>0</sub> field mapping**
 
 Any multi-echo gradient echo pulse sequence can be used for the B<sub>0</sub> field mapping. However, Siemens predefined _gre_field_map_ pulse sequence can be easily employed for this purpose.
 
