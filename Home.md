@@ -4,7 +4,6 @@ Welcome to the B<sub>0</sub> field mapping for Siemens 3T Prisma scanner wiki!
 # B<sub>0</sub> field mapping
 ## **1. Introduction**
 
-
 B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens _gre_field_map_ pulse sequence and available FSL tools is outlined. The Siemens _gre_field_map_ pulse sequence is introduced, and B<sub>0</sub> field map reconstruction procedure through _fsl_prepare_fieldmap_ GUI is described. An example protocol is provided, and an in vivo example is presented. 
 
 ***
@@ -65,16 +64,8 @@ The in vivo data presented in 5 was acquired using the following protocol:
 
 To demonstrate the outlined approach, sample in vivo axial brain slices from a healthy female volunteer acquired with the Siemens _gre_field_map_ pulse sequence, as well as, the reconstructed B<sub>0</sub> field maps using _fsl_prepare_fieldmap_ are presented:
  
-### 5.1. Magnitude images from TE1:
-![Mag_TE1](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/9b5b6a10-5ef5-4f84-b075-6c1293a4d91a)
-### 5.2. Magnitude images from TE2:
-![Mag_TE2](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/dc297b19-2fb5-4ce9-8c12-5b685eda65fb)
-### 5.3. Phase difference maps:
-![Phase difference](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/dccc24a8-41d2-425e-ac69-f32e2dcb4330)
-### 5.4. Brain extracted magnitude images from TE1:
-![Mag_TE1 (brain extracted)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/3ba41dfc-60ad-4d97-a2ed-4f1178fc5045)
-### 5.5. Reconstructed B<sub>0</sub> field maps in rad/s:
-![Field map (rad:sec)](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/20a7df68-79d9-4803-86c0-6060dab21ac0)
+![Untitled 001](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/6a3cdeee-afc8-4707-968e-ca2f0f5d79a7)
+![Untitled 002](https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/5388cf75-7c89-4404-bd69-423180996057)
 
 ***
 
