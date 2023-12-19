@@ -71,11 +71,8 @@ To demonstrate the outlined approach, sample in vivo axial brain slices from a h
 ***
 
 ## **6. References**
-
-(1) https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
-
-(2) https://ece-classes.usc.edu/ee591/library/Pauly-FieldMaps.pdf
-
-(3) https://mriquestions.com/how-to-map-bo.html
+1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
+1. https://ece-classes.usc.edu/ee591/library/Pauly-FieldMaps.pdf
+1. https://mriquestions.com/how-to-map-bo.html
 
 ***
