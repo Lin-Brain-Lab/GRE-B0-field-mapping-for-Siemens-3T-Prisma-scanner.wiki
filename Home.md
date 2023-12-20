@@ -31,7 +31,7 @@ To reconstruct the B<sub>0</sub> field map through the _fsl_prepare_fieldmap_ GU
 1. Difference of echo times in ms
 
 
-The reconstruction process is described step-by-step:
+The reconstruct the B<sub>0</sub> field map:
 
 **Step 1:**
 Get the magnitude and phase difference Dicom images off the scanner, and convert them to Nifti files (i.e. *.nii.gz).
