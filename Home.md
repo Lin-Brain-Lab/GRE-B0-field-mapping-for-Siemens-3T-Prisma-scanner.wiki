@@ -1,6 +1,3 @@
-Welcome to the B<sub>0</sub> field mapping for Siemens 3T Prisma scanner wiki!
-
-
 # B<sub>0</sub> field mapping
 ## **1. Introduction**
 
