@@ -5,7 +5,7 @@ B<sub>0</sub> field mapping for Siemens 3T Prisma scanner using Siemens _gre_fie
 
 ***
 
-## **2. Data acquisition for B<sub>0</sub> field mapping**
+## **2. Data acquisition**
 
 Any multi-echo gradient echo pulse sequence can be used for the B<sub>0</sub> field mapping. However, Siemens predefined _gre_field_mapping_ pulse sequence can be easily employed for this purpose.
 
@@ -18,9 +18,17 @@ The magnitude images are also used for brain extraction (i.e. filtering the back
 Below, the timing diagram of the _gre_field_mapping_ pulse sequence is depicted:
 <img width="739" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/f219c997-5966-466c-bbe7-9d73703e10a0">
 
+
 ***
 
-## **3. Scaled B<sub>0</sub> field map reconstruction using FSL**
+## **3. Protocol**
+The in vivo data presented in 5 was acquired using the following protocol:
+
+<img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
+
+***
+
+## **4. Scaled B<sub>0</sub> field map reconstruction using FSL**
 To reconstruct the B<sub>0</sub> field map through the _fsl_prepare_fieldmap_ GUI, following inputs are required:
 
 1. Phase difference map
@@ -53,13 +61,6 @@ To remove the noisy edges from the brain extracted magnitude image from step 3, 
 Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase image, noise reduced brain extracted magnitude image from step 4, and the difference of the echo times in ms, and set the name and location of the output file, as desired:
 
 <img width="481" alt="image" src="https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/c9e2ba4f-00ed-4fd5-8c25-857f6e8681b8">
-
-***
-
-## **4. Protocol**
-The in vivo data presented in 5 was acquired using the following protocol:
-
-<img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
 
 ***
 
