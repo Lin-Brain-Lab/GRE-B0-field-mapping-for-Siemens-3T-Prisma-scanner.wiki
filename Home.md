@@ -61,7 +61,7 @@ The in vivo data presented in 5 was acquired using the following protocol:
 
 To demonstrate the outlined approach, sample in vivo axial brain slices (i.e. magnitude and phase difference maps) from a healthy female volunteer acquired with the Siemens _gre_field_mapping_ pulse sequence, as well as, the reconstructed B<sub>0</sub> field maps using _fsl_prepare_fieldmap_ are presented:
  
-<img width="1102" alt="image" src="https://github.com/Lin-Brain-Lab/B0-field-mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/1b7e0d4f-d8c6-4bee-9dcc-4a337ff93686">
+<img width="1099" alt="image" src="https://github.com/Lin-Brain-Lab/B0-field-mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/11a64854-2d5a-42d1-b1a7-6d7aefbecbfa">
 
 ***
 
