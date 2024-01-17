@@ -43,7 +43,7 @@ Use the best looking magnitude image, and brain extract it (i.e. to mask the bac
 
 Brain extraction of the magnitude image is very important and must be tight - that is, it must exclude all non-brain voxels and any voxels with only a small partial volume contribution. The reason for this is that these areas are normally very noisy in the phase image.
 
-**Step 4:**
+**Step 5:**
 Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase difference map, brain extracted magnitude data, and the difference of the echo times in ms, and set the name and location of the output file, as desired:
 
 <img width="478" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/67361410-6f29-4605-aadf-4197aae0ef2d">
