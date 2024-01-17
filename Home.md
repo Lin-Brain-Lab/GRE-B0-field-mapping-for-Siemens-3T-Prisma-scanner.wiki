@@ -70,9 +70,20 @@ To demonstrate the outlined approach, sample in vivo axial brain slices (i.e. ma
 
 ***
 
-## **6. References**
+## **6. Input data:**
+
+
+[Mag_e1.nii.gz](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/files/13968625/Mag_e1.nii.gz)
+
+[Mag_e2.nii.gz](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/files/13968626/Mag_e2.nii.gz)
+
+[ph.nii.gz](https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/files/13968627/ph.nii.gz)
+
+
+***
+
+## **7. References**
 1. https://fsl.fmrib.ox.ac.uk/fsl/fslwiki/FUGUE/Guide
 1. https://ece-classes.usc.edu/ee591/library/Pauly-FieldMaps.pdf
 1. https://mriquestions.com/how-to-map-bo.html
 
-***
