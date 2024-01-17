@@ -39,7 +39,8 @@ Note the difference of echo times from the console in ms.
 **Step 3:**
 Use the best looking magnitude image, and brain extract it (i.e. to mask the background noise) through the FSL Bet by typing _bet_gui_ in the command line:
 
-<img width="602" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/d6330e9d-9f75-4cee-ad4a-fcba78be7607">
+<img width="424" alt="image" src="https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/5e38eb89-2b7e-412b-b933-28c1a5397279">
+
 
 Brain extraction of the magnitude image is very important and must be tight - that is, it must exclude all non-brain voxels and any voxels with only a small partial volume contribution. The reason for this is that these areas are normally very noisy in the phase image.
 
