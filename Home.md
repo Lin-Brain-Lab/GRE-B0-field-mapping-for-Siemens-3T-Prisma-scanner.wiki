@@ -24,7 +24,7 @@ Below, the timing diagram of the _gre_field_mapping_ pulse sequence is depicted:
 To reconstruct the B<sub>0</sub> field map through the _fsl_prepare_fieldmap_ GUI, following inputs are required:
 
 1. Phase difference map
-1. Brain extracted magnitude image
+1. Noise reduced brain extracted magnitude image
 1. Difference of echo times in ms
 
 
