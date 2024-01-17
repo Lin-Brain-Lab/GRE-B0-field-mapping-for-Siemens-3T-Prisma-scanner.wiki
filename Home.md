@@ -47,7 +47,7 @@ Brain extraction of the magnitude image is very important and must be tight - th
 **Step 4:**
 To remove the noisy edges from the brain extracted magnitude image from step 3, run:
 
-    fslmaths NoisyBrainExtracted.nii.gz -ero NoiseReducedBrainExtracted.nii.gz
+    fslmaths PATH/NoisyBrainExtracted.nii.gz -ero PATH/NoiseReducedBrainExtracted.nii.gz
 
 **Step 5:**
 Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase difference map data, noise reduced brain extracted magnitude images data from step 4, and the difference of the echo times in ms, and set the name and location of the output file, as desired:
