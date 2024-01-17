@@ -44,7 +44,8 @@ Use the best looking magnitude image, and brain extract it (i.e. to mask the bac
 Brain extraction of the magnitude image is very important and must be tight - that is, it must exclude all non-brain voxels and any voxels with only a small partial volume contribution. The reason for this is that these areas are normally very noisy in the phase image.
 
 **Step 4:**
-To remove the noisy edges from the brain extracted magnitude image from step 3, run `fslmaths NoisyBrainExtracted.nii.gz -ero NoiseReducedBrainExtracted.nii.gz`
+To remove the noisy edges from the brain extracted magnitude image from step 3, run:
+     `fslmaths NoisyBrainExtracted.nii.gz -ero NoiseReducedBrainExtracted.nii.gz`
 
 **Step 5:**
 Through the command line, type _fsl_prepare_fieldmap_gui_, and upload the phase difference map, noise reduced brain extracted magnitude data from step 4, and the difference of the echo times in ms, and set the name and location of the output file, as desired:
