@@ -24,7 +24,7 @@ Below, the timing diagram of the _gre_field_mapping_ pulse sequence is depicted:
 ## **3. Protocol**
 The in vivo data presented in 5 were acquired using the following protocol:
 
-<img width="963" alt="image" src="https://github.com/Lin-Brain-Lab/B0-Field-Mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/74cf6318-f198-4bf1-bc02-c08da1e54887">
+<img width="880" alt="image" src="https://github.com/Lin-Brain-Lab/GRE-B0-field-mapping-for-Siemens-3T-Prisma-scanner/assets/152513951/275137cd-96aa-4902-9e30-5930ece714b6">
 
 ***
 
